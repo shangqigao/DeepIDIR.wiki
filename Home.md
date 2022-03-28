@@ -1,21 +1,27 @@
-Welcome to the DeepIDIR wiki!
 # Deep Image Decomposition and Reconstruction
-This is the title of PhD dissertation
-
-***
 
 ## Forward
-### Decomposition and reconstruction
->Decomposition is a methodology of the essence of things--From *Deep Image Decomposition and Reconstruction*
-***
+- [Image Decomposition]()
+- [Image Reconstruction]()
+- [Challenges]()
 
-## Rank-one decomposition and RONet
-This topic comes from a previous work on ""
+## Rank-one network: from a mathematical perspective
+- [Rank-one projection]()
+- [Rank-one decomposition]()
+- [Rank-one reconstruction]()
 
-***
-## Stochastic Modeling and BayeSR
-This topic comes from 
+## Deep Bayesian super-resolution: from a statistical perspective
+- [Statistical modeling of image degradation]()
+- [Variational inference for MAP]()
+- [Deep Bayesian super-resolution framework]()
 
-***
-## Joint Modeling and BayeSeg
-This topic comes from
+## Deep Bayesian segmentation: an application
+- [Joint modeling of image and label]()
+- [Deep Bayesian segmentation framework]()
+
+## Communication
+- [FAQ page]()
+- [Ask a question]()
+
+## Information
+- [Change log]()
