@@ -16,3 +16,10 @@
 - [Joint modeling]()
 - [Variational inference]()
 - [Deep Bayesian framework]()
+
+## Communication
+- [FAQ page]()
+- [Ask a question]()
+
+## Information
+- Change log
